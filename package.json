@@ -50,7 +50,7 @@
   },
   "devDependencies": {
     "browserify": "^17.0.1",
-    "nodemon": "^3.1.14",
+    "nodemon": "^3.1.15",
     "snyk": "^1.1310.0"
   },
   "license": "Apache-2.0"
